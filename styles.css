@@ -1,0 +1,22 @@
+.news-cards {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+gap: 20px;
+}
+.news-card {
+  transition: all 0.3s ease;
+}
+.news-card:hover {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+ .announce {
+   overflow: hidden;
+   max-height: 0;
+   opacity: 0;
+   transition: max-height 0.5s ease, opacity 0.5s ease;
+ }
+
+ .announce.show {
+   max-height: 1000px; 
+   opacity: 1;
+ }
